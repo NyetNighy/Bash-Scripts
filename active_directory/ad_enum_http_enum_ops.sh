@@ -3,13 +3,13 @@
 # AD Scan Script - Reliable authenticated enumeration (no double-domain bug)
 
 TARGET=$1
-DOMAIN=$2          # e.g., bctec.local
+DOMAIN=$2          # e.g., contoso.local
 USER=$3            # Just the username, e.g., administrator (NO domain prefix)
 PASS=$4
 
 if [ -z "$TARGET" ]; then
     echo "Usage: $0 <target_ip> [domain] <username> <password>"
-    echo "Example: $0 10.10.100.18 bctec.local administrator Propose-Headache6-Outdated"
+    echo "Example: $0 10.0.0.10 contoso.local administrator <password>"
     exit 1
 fi
 
